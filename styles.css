@@ -183,6 +183,7 @@ a {
     color: var(--white);
     background-color: var(--primary-dark);
 }
+
 .hero-slides {
     position: absolute;
     inset: 0;
@@ -195,7 +196,7 @@ a {
     background-position: center;
     opacity: 0;
     transform: scale(1.04);
-    transition: opacity 0.9s ease-in-out, transform 6s ease-out;
+    transition:  transform 6s ease-out;
 }
 .hero-slide.active {
     opacity: 1;
